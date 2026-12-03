@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Number Quest 1–50 | Adventure with Numbers</title>
+    <title>Number Quest 1–50: Adventure with Numbers</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -52,7 +52,6 @@
             font-family: 'Fredoka', sans-serif;
         }
 
-        /* Animated Elements */
         @keyframes float-slow {
             0%, 100% { transform: translateY(0px) rotate(-2deg); }
             50% { transform: translateY(-10px) rotate(2deg); }
@@ -96,7 +95,6 @@
         .mic-bar:nth-child(3) { animation-delay: 0.30s; background-color: #34D399; }
         .mic-bar:nth-child(4) { animation-delay: 0.45s; background-color: #A78BFA; }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 12px;
         }
@@ -109,7 +107,6 @@
             border: 2px solid #BAE6FD;
         }
 
-        /* Print styling for Explorer Certificate */
         @media print {
             body {
                 background: white !important;
@@ -131,14 +128,13 @@
 </head>
 <body class="flex flex-col min-h-screen selection:bg-sunyellow selection:text-deepblue">
 
-    <!-- TOP HEADER / KID-FRIENDLY NAVIGATION DASHBOARD -->
+    <!-- TOP HEADER / DASHBOARD -->
     <header class="bg-cloudwhite border-b-8 border-sunyellow shadow-lg sticky top-0 z-50 no-print">
         <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 flex flex-wrap items-center justify-between gap-3">
             
             <!-- Logo & Mascot -->
             <div class="flex items-center space-x-3 cursor-pointer" onclick="switchSection('explore')">
                 <div class="w-14 h-14 bg-gradient-to-tr from-sunorange to-sunyellow rounded-2xl flex items-center justify-center shadow-md transform hover:rotate-6 transition">
-                    <!-- Nico Robot SVG Icon -->
                     <svg class="w-10 h-10 drop-shadow" viewBox="0 0 100 100" fill="none">
                         <rect x="20" y="30" width="60" height="50" rx="15" fill="#3B82F6" stroke="#1E3A8A" stroke-width="4"/>
                         <rect x="30" y="40" width="40" height="25" rx="8" fill="#FEF08A"/>
@@ -154,11 +150,11 @@
                     </svg>
                 </div>
                 <div>
-                    <h1 class="text-2xl sm:text-3xl font-heading font-black text-deepblue tracking-tight leading-none">
-                        Number Quest <span class="text-coralpink">1–50</span>
+                    <h1 class="text-xl sm:text-2xl lg:text-3xl font-heading font-black text-deepblue tracking-tight leading-none">
+                        Number Quest <span class="text-coralpink">1–50</span>: <span class="text-indigo-700 text-lg sm:text-xl lg:text-2xl">Adventure with Numbers</span>
                     </h1>
-                    <p class="text-xs sm:text-sm font-bold text-emeraldgreen flex items-center gap-1">
-                        <span>🤖 Adventure with Nico on Number Island!</span>
+                    <p class="text-xs sm:text-sm font-bold text-emeraldgreen flex items-center gap-1 mt-0.5">
+                        <span>🤖 Help Nico the Robot recover the lost numbers!</span>
                     </p>
                 </div>
             </div>
@@ -176,13 +172,11 @@
 
             <!-- Controls & Live Star Counter -->
             <div class="flex items-center space-x-3">
-                <!-- Audio Test Button -->
                 <button onclick="testAudioVoice()" class="bg-mintgreen hover:bg-emeraldgreen text-deepblue font-heading font-bold px-3 py-2 rounded-2xl text-xs sm:text-sm shadow border-2 border-emerald-500 flex items-center space-x-1.5 transform hover:scale-105 transition" title="Test voice sound on your device">
                     <span class="text-lg">🔊</span>
                     <span class="hidden sm:inline">Test Voice</span>
                 </button>
 
-                <!-- Stars Counter -->
                 <div class="bg-gradient-to-r from-sunyellow to-amber-300 px-4 py-2 rounded-2xl border-2 border-amber-400 shadow-md flex items-center space-x-2 animate-pulse-bounce">
                     <span class="text-2xl">⭐</span>
                     <div>
@@ -208,6 +202,9 @@
             <button id="nav-btn-realtalk" onclick="switchSection('realtalk')" class="nav-btn bg-sky-200 text-deepblue font-heading px-5 py-2.5 rounded-2xl text-sm sm:text-base font-bold flex items-center space-x-2 hover:bg-sky-300 transition">
                 <span class="text-xl">🗣️</span> <span>4. Real Talk (CLT)</span>
             </button>
+            <button id="nav-btn-assessment" onclick="switchSection('assessment')" class="nav-btn bg-sky-200 text-deepblue font-heading px-5 py-2.5 rounded-2xl text-sm sm:text-base font-bold flex items-center space-x-2 hover:bg-sky-300 transition">
+                <span class="text-xl">📊</span> <span>Skill Assessment</span>
+            </button>
             <button id="nav-btn-certificate" onclick="switchSection('certificate')" class="nav-btn bg-sky-200 text-deepblue font-heading px-5 py-2.5 rounded-2xl text-sm sm:text-base font-bold flex items-center space-x-2 hover:bg-sky-300 transition">
                 <span class="text-xl">🏆</span> <span>Certificate</span>
             </button>
@@ -222,21 +219,19 @@
              =================================================================== -->
         <section id="section-explore" class="space-y-6">
             
-            <!-- Banner with Mascot -->
             <div class="bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 rounded-3xl p-6 shadow-2xl text-cloudwhite flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
                 <div class="space-y-3 max-w-2xl z-10">
                     <span class="bg-sunyellow text-deepblue font-heading text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow">
                         LabINNOVA Grade 3 • Level A1/A2
                     </span>
                     <h2 class="text-3xl sm:text-4xl font-heading font-black leading-tight text-sunyellow drop-shadow-md">
-                        Help Nico find the missing numbers!
+                        Number Quest 1–50: Adventure with Numbers
                     </h2>
                     <p class="text-base text-blue-100 font-semibold leading-relaxed">
-                        Oh no! A playful wind scattered numbers 1 to 50 all over Number Island! Tap any card to hear real pronunciation, count visual items, and practice rhythm chants!
+                        Tap any number card (1–50) to hear natural English pronunciation, read an everyday sentence, and count the exact matching objects in groups of 10!
                     </p>
                 </div>
 
-                <!-- Mascot Card -->
                 <div class="w-36 h-36 sm:w-44 sm:h-44 bg-cloudwhite/10 backdrop-blur-md border-4 border-sunyellow/60 rounded-3xl p-3 flex flex-col items-center justify-center relative flex-shrink-0 animate-float shadow-xl">
                     <svg class="w-24 h-24 drop-shadow-lg" viewBox="0 0 100 100" fill="none">
                         <rect x="20" y="30" width="60" height="50" rx="15" fill="#3B82F6" stroke="#FFFFFF" stroke-width="3"/>
@@ -260,7 +255,7 @@
                 </div>
             </div>
 
-            <!-- Level Scaffolding & Audio Controls -->
+            <!-- Level Scaffolding & Controls -->
             <div class="bg-cloudwhite rounded-3xl p-5 border-4 border-sky-200 shadow-md space-y-4">
                 <div class="flex flex-col lg:flex-row items-center justify-between gap-4 border-b border-sky-100 pb-4">
                     <div class="w-full lg:w-auto">
@@ -319,12 +314,10 @@
                         <span>🔢</span> <span>Interactive Island Number Chart (Tap to Listen!)</span>
                     </h3>
                 </div>
-                <div id="number-grid" class="grid grid-cols-5 sm:grid-cols-10 gap-2 sm:gap-3">
-                    <!-- Populated dynamically -->
-                </div>
+                <div id="number-grid" class="grid grid-cols-5 sm:grid-cols-10 gap-2 sm:gap-3"></div>
             </div>
 
-            <!-- Flashcard Modal -->
+            <!-- Contextual Flashcard Modal -->
             <div id="flashcard-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
                 <div class="bg-cloudwhite border-8 border-sunyellow rounded-3xl max-w-lg w-full p-6 shadow-2xl relative animate-pulse-bounce">
                     <button onclick="closeFlashcard()" class="absolute top-4 right-4 bg-rose-500 text-cloudwhite hover:bg-rose-600 font-heading text-lg font-black w-10 h-10 rounded-full flex items-center justify-center shadow">✕</button>
@@ -337,12 +330,19 @@
                             <h4 id="fc-word" class="text-3xl font-heading font-black text-deepblue capitalize">--</h4>
                             <p id="fc-hyphen-note" class="text-xs font-bold text-coralpink mt-1"></p>
                         </div>
+
+                        <!-- Real Contextual Sentence -->
+                        <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3 w-full text-center space-y-1">
+                            <span class="text-[10px] font-bold text-amber-800 uppercase block">💬 Everyday Communicative Context:</span>
+                            <p id="fc-context-sentence" class="text-sm font-heading font-bold text-deepblue italic">"I have 14 stars on my map!"</p>
+                        </div>
+
                         <button id="fc-audio-btn" class="bg-emeraldgreen hover:bg-emerald-600 text-cloudwhite font-heading font-bold px-6 py-2.5 rounded-full text-base shadow-lg flex items-center space-x-2 transform hover:scale-105 transition">
-                            <span class="text-xl">🔊</span> <span>Listen Pronunciation</span>
+                            <span class="text-xl">🔊</span> <span>Listen Sentence</span>
                         </button>
                         <div class="w-full bg-sky-50 rounded-2xl p-4 border-2 border-sky-200">
-                            <span id="fc-quantity-label" class="text-xs font-bold text-slate-500 uppercase block mb-2">Visual Quantity:</span>
-                            <div id="fc-items-grid" class="flex flex-wrap justify-center gap-1.5 max-h-36 overflow-y-auto p-2 bg-cloudwhite rounded-xl border border-sky-100"></div>
+                            <span id="fc-quantity-label" class="text-xs font-bold text-slate-500 uppercase block mb-2">Visual Quantity (Count by 10s!):</span>
+                            <div id="fc-items-grid" class="flex flex-col items-center gap-1.5 max-h-44 overflow-y-auto p-2 bg-cloudwhite rounded-xl border border-sky-100"></div>
                         </div>
                     </div>
                 </div>
@@ -404,6 +404,16 @@
                                 <span class="block text-xs font-bold text-emerald-900">THIR-ty 🔊</span>
                             </button>
                         </div>
+                        <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-xs space-y-1.5">
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-rose-800 font-semibold">🧒 "My cousin is <strong>thirteen</strong>."</span>
+                                <button onclick="speakText('My cousin is thirteen years old.')" class="text-[11px] bg-rose-100 hover:bg-rose-200 text-rose-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-emerald-800 font-semibold">👩 "My aunt is <strong>thirty</strong>."</span>
+                                <button onclick="speakText('My aunt is thirty years old.')" class="text-[11px] bg-emerald-100 hover:bg-emerald-200 text-emerald-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
+                        </div>
                         <button onclick="speakMinimalPair('thirteen', 'thirty')" class="w-full bg-purple-100 hover:bg-purple-200 text-purple-900 border border-purple-300 rounded-xl py-1.5 text-xs font-heading font-bold transition flex items-center justify-center space-x-1">
                             <span>🔊 Listen Pair (thirteen ... thirty)</span>
                         </button>
@@ -424,6 +434,16 @@
                                 <span class="block text-3xl font-heading font-black text-emerald-600 group-hover:scale-110 transition-transform">40</span>
                                 <span class="block text-xs font-bold text-emerald-900">FOR-ty 🔊</span>
                             </button>
+                        </div>
+                        <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-xs space-y-1.5">
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-rose-800 font-semibold">🍓 "There are <strong>fourteen</strong> berries."</span>
+                                <button onclick="speakText('There are fourteen strawberries in the bowl.')" class="text-[11px] bg-rose-100 hover:bg-rose-200 text-rose-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-emerald-800 font-semibold">⛵ "There are <strong>forty</strong> sailboats."</span>
+                                <button onclick="speakText('There are forty sailboats on the blue lake.')" class="text-[11px] bg-emerald-100 hover:bg-emerald-200 text-emerald-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
                         </div>
                         <button onclick="speakMinimalPair('fourteen', 'forty')" class="w-full bg-purple-100 hover:bg-purple-200 text-purple-900 border border-purple-300 rounded-xl py-1.5 text-xs font-heading font-bold transition flex items-center justify-center space-x-1">
                             <span>🔊 Listen Pair (fourteen ... forty)</span>
@@ -446,29 +466,59 @@
                                 <span class="block text-xs font-bold text-emerald-900">FIF-ty 🔊</span>
                             </button>
                         </div>
+                        <div class="bg-white border border-slate-200 rounded-xl p-2.5 text-xs space-y-1.5">
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-rose-800 font-semibold">🚌 "Take school bus <strong>fifteen</strong>."</span>
+                                <button onclick="speakText('Take school bus fifteen to the park.')" class="text-[11px] bg-rose-100 hover:bg-rose-200 text-rose-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="text-emerald-800 font-semibold">🪙 "The trophy costs <strong>fifty</strong> coins."</span>
+                                <button onclick="speakText('The golden trophy costs fifty coins.')" class="text-[11px] bg-emerald-100 hover:bg-emerald-200 text-emerald-800 px-2 py-0.5 rounded-lg font-bold shrink-0">🔊</button>
+                            </div>
+                        </div>
                         <button onclick="speakMinimalPair('fifteen', 'fifty')" class="w-full bg-purple-100 hover:bg-purple-200 text-purple-900 border border-purple-300 rounded-xl py-1.5 text-xs font-heading font-bold transition flex items-center justify-center space-x-1">
                             <span>🔊 Listen Pair (fifteen ... fifty)</span>
                         </button>
                     </div>
+                </div>
+
+                <!-- Contextual Minimal-Pair Quick Ear Check -->
+                <div class="bg-gradient-to-r from-indigo-50 to-purple-50 border-2 border-indigo-200 rounded-2xl p-5 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span class="text-xs font-bold text-indigo-700 uppercase tracking-wider">🎧 Contextual Ear Check</span>
+                            <h4 class="font-heading font-bold text-deepblue text-lg">Listen to Nico's Sentence & Pick the Right Number!</h4>
+                        </div>
+                        <button onclick="playTeenTyChallenge()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-heading font-bold text-xs px-4 py-2 rounded-full shadow flex items-center space-x-1.5 transition">
+                            <span>🔊 Hear Challenge Sentence</span>
+                        </button>
+                    </div>
+                    <p id="teenty-challenge-hint" class="text-xs text-slate-600 font-semibold">
+                        Press "Hear Challenge Sentence" and listen carefully for -TEEN vs -TY in context!
+                    </p>
+                    <div id="teenty-challenge-options" class="grid grid-cols-2 gap-3 max-w-md">
+                        <button onclick="checkTeenTyChallenge(14)" class="bg-white hover:bg-indigo-100 border-2 border-indigo-300 rounded-xl py-2.5 px-4 font-heading font-black text-deepblue text-lg shadow-sm transition">14 (fourteen)</button>
+                        <button onclick="checkTeenTyChallenge(40)" class="bg-white hover:bg-indigo-100 border-2 border-indigo-300 rounded-xl py-2.5 px-4 font-heading font-black text-deepblue text-lg shadow-sm transition">40 (forty)</button>
+                    </div>
+                    <div id="teenty-challenge-feedback" class="hidden text-xs font-bold p-3 rounded-xl"></div>
                 </div>
             </div>
         </section>
 
 
         <!-- ===================================================================
-             SECTION 3: 4 GAMIFIED MISSIONS (LISTENING, READING, WRITING, SPEAKING)
+             SECTION 3: 4 GAMIFIED CONTEXTUAL MISSIONS
              =================================================================== -->
         <section id="section-missions" class="space-y-6 hidden">
             
-            <!-- Missions Hub -->
             <div id="mission-hub" class="space-y-6">
                 <div class="bg-cloudwhite rounded-3xl p-6 border-4 border-sunyellow shadow-lg text-center space-y-2">
                     <span class="bg-sunyellow text-amber-950 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
-                        LabINNOVA Gamified Challenges
+                        LabINNOVA Gamified Contextual Challenges
                     </span>
                     <h2 class="text-3xl font-heading font-black text-deepblue">🚀 Choose an Island Mission!</h2>
                     <p class="text-slate-600 text-sm font-semibold max-w-xl mx-auto">
-                        Earn 10 stars for every completed mission round! Finish all 4 skills to win your Explorer Certificate!
+                        Practice listening, reading, writing, and speaking in real adventure situations! Earn 10 stars for every completed mission round!
                     </p>
                 </div>
 
@@ -479,11 +529,11 @@
                         <div class="space-y-3">
                             <div class="w-14 h-14 bg-rose-100 border-2 border-rose-300 rounded-2xl flex items-center justify-center text-3xl shadow-inner">🎈</div>
                             <div>
-                                <span class="text-xs font-bold text-rose-600 uppercase tracking-wider block">Mission 1 • Listening</span>
+                                <span class="text-xs font-bold text-rose-600 uppercase tracking-wider block">Mission 1 • Listening in Context</span>
                                 <h3 class="text-xl font-heading font-black text-deepblue">Pop the Balloons</h3>
                             </div>
                             <p class="text-xs text-slate-600 font-semibold leading-relaxed">
-                                Listen to Nico speak a number and pop the matching balloon! Watch out for 13 vs 30!
+                                Listen to Nico narrate mini-situations (lockers, ages, items) and pop the correct balloon!
                             </p>
                         </div>
                         <div class="pt-6 space-y-2">
@@ -501,11 +551,11 @@
                         <div class="space-y-3">
                             <div class="w-14 h-14 bg-amber-100 border-2 border-amber-300 rounded-2xl flex items-center justify-center text-3xl shadow-inner">💎</div>
                             <div>
-                                <span class="text-xs font-bold text-amber-700 uppercase tracking-wider block">Mission 2 • Reading</span>
+                                <span class="text-xs font-bold text-amber-700 uppercase tracking-wider block">Mission 2 • Reading Clues</span>
                                 <h3 class="text-xl font-heading font-black text-deepblue">Treasure Chest</h3>
                             </div>
                             <p class="text-xs text-slate-600 font-semibold leading-relaxed">
-                                Read the English map clue word (e.g. "thirty-five") and open the right numbered chest!
+                                Read contextual adventure clues (cave doors, shop prices, character ages) and open the right chest!
                             </p>
                         </div>
                         <div class="pt-6 space-y-2">
@@ -523,11 +573,11 @@
                         <div class="space-y-3">
                             <div class="w-14 h-14 bg-emerald-100 border-2 border-emerald-300 rounded-2xl flex items-center justify-center text-3xl shadow-inner">🔐</div>
                             <div>
-                                <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider block">Mission 3 • Writing</span>
+                                <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider block">Mission 3 • Contextual Writing</span>
                                 <h3 class="text-xl font-heading font-black text-deepblue">Secret Code Lab</h3>
                             </div>
                             <p class="text-xs text-slate-600 font-semibold leading-relaxed">
-                                Type the English words to crack the spy code! Use the hyphen button for compound numbers.
+                                Fill in the blanks with written English number words to complete island logbook sentences!
                             </p>
                         </div>
                         <div class="pt-6 space-y-2">
@@ -545,11 +595,11 @@
                         <div class="space-y-3">
                             <div class="w-14 h-14 bg-purple-100 border-2 border-purple-400 rounded-2xl flex items-center justify-center text-3xl shadow-inner">🎤</div>
                             <div>
-                                <span class="text-xs font-bold text-purple-700 uppercase tracking-wider block">Mission 4 • Speaking (Real Voice)</span>
+                                <span class="text-xs font-bold text-purple-700 uppercase tracking-wider block">Mission 4 • Oral Interaction</span>
                                 <h3 class="text-xl font-heading font-black text-deepblue">Echo Cave Studio</h3>
                             </div>
                             <p class="text-xs text-slate-600 font-semibold leading-relaxed">
-                                Prominent "Press to Speak" microphone studio with live evaluation, recording & voice simulation chips!
+                                Always-visible mic button with speech evaluation! Respond to Nico's questions in full sentences!
                             </p>
                         </div>
                         <div class="pt-6">
@@ -568,11 +618,11 @@
                     <span>⬅ Back to Mission Map</span>
                 </button>
 
-                <!-- GAME 1: POP THE BALLOONS -->
+                <!-- GAME 1: POP THE BALLOONS (LISTENING IN CONTEXT) -->
                 <div id="game-m1" class="hidden space-y-6">
                     <div class="text-center space-y-1">
                         <span class="bg-rose-100 text-rose-700 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Mission 1 • Round <span id="m1-round">1</span>/6</span>
-                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">🎈 Listen & Pop the Balloon!</h3>
+                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">🎈 Listen to Nico's Mini-Story!</h3>
                         <div class="pt-2">
                             <a href="https://wordwall.net/es/resource/124259154?wwmethod=link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-300 font-heading font-bold px-4 py-1.5 rounded-full text-xs transition shadow-sm">
                                 <span>🎈 Practice More on Wordwall! 🚀</span>
@@ -580,21 +630,23 @@
                         </div>
                     </div>
 
-                    <div class="flex justify-center my-4">
-                        <button onclick="playM1Audio()" class="bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-cloudwhite font-heading font-bold px-8 py-4 rounded-full text-xl shadow-xl flex items-center space-x-3 transform hover:scale-105 transition border-4 border-cloudwhite">
-                            <span class="text-3xl">🔊</span> <span>Listen to Nico</span>
+                    <div class="bg-rose-50 border-2 border-rose-300 rounded-2xl p-4 max-w-xl mx-auto text-center space-y-2">
+                        <span class="text-xs font-bold text-rose-700 uppercase tracking-widest block">🎧 Listen to the Situation:</span>
+                        <p id="m1-context-text" class="text-base font-heading font-bold text-deepblue">"Hi! My secret locker on Number Island is number thirty-eight!"</p>
+                        <button onclick="playM1Audio()" class="bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-cloudwhite font-heading font-bold px-6 py-2.5 rounded-full text-sm shadow-md flex items-center space-x-2 mx-auto transition">
+                            <span class="text-xl">🔊</span> <span>Replay Audio Scene</span>
                         </button>
                     </div>
 
-                    <div id="m1-balloons-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-6"></div>
+                    <div id="m1-balloons-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4"></div>
                     <div id="m1-feedback" class="hidden p-4 rounded-2xl text-center font-heading font-bold text-base"></div>
                 </div>
 
-                <!-- GAME 2: TREASURE CHEST -->
+                <!-- GAME 2: TREASURE CHEST (READING COMPREHENSION IN CONTEXT) -->
                 <div id="game-m2" class="hidden space-y-6">
                     <div class="text-center space-y-1">
                         <span class="bg-amber-100 text-amber-800 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Mission 2 • Round <span id="m2-round">1</span>/6</span>
-                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">💎 Read the Clue & Unlock the Chest!</h3>
+                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">💎 Read the Contextual Clue Note!</h3>
                         <div class="pt-2">
                             <a href="https://es.educaplay.com/recursos-educativos/31618423-mission_2_treasure_chest.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 font-heading font-bold px-4 py-1.5 rounded-full text-xs transition shadow-sm">
                                 <span>💎 Practice More on Educaplay! 🚀</span>
@@ -602,20 +654,22 @@
                         </div>
                     </div>
 
-                    <div class="bg-amber-50 border-4 border-amber-300 rounded-3xl p-6 text-center max-w-lg mx-auto shadow-lg space-y-2">
-                        <span class="text-xs font-bold text-amber-700 uppercase tracking-widest block">📜 Island Pirate Map Clue</span>
-                        <h4 id="m2-clue-text" class="text-3xl sm:text-4xl font-heading font-black text-rose-600 capitalize">"thirty-five"</h4>
+                    <div class="bg-amber-50 border-4 border-amber-300 rounded-3xl p-6 text-center max-w-lg mx-auto shadow-lg space-y-3">
+                        <span class="text-xs font-bold text-amber-700 uppercase tracking-widest block">📜 Island Adventure Log Clue</span>
+                        <h4 id="m2-clue-text" class="text-xl sm:text-2xl font-heading font-bold text-deepblue leading-relaxed">
+                            "The key to Maya's cave door is chest number <span class="text-coralpink font-black">forty-two</span>."
+                        </h4>
                     </div>
 
                     <div id="m2-chests-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4"></div>
                     <div id="m2-feedback" class="hidden p-4 rounded-2xl text-center font-heading font-bold text-base"></div>
                 </div>
 
-                <!-- GAME 3: SECRET CODE LAB -->
+                <!-- GAME 3: SECRET CODE LAB (CONTEXTUAL WRITING) -->
                 <div id="game-m3" class="hidden space-y-6">
                     <div class="text-center space-y-1">
                         <span class="bg-emerald-100 text-emerald-800 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Mission 3 • Round <span id="m3-round">1</span>/6</span>
-                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">🔐 Secret Code Lab</h3>
+                        <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">🔐 Contextual Logbook Code</h3>
                         <div class="pt-2">
                             <a href="https://view.genially.com/6b01ab6a728f59ea93a542d0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-300 font-heading font-bold px-4 py-1.5 rounded-full text-xs transition shadow-sm">
                                 <span>🔐 Practice More on Genially! 🚀</span>
@@ -623,17 +677,19 @@
                         </div>
                     </div>
 
-                    <div class="bg-emerald-50 border-4 border-emerald-200 rounded-3xl p-6 max-w-md mx-auto space-y-4 text-center shadow-lg">
-                        <div class="inline-block bg-cloudwhite border-4 border-emerald-400 px-8 py-3 rounded-2xl shadow-inner">
-                            <span class="text-xs text-slate-400 block font-bold uppercase">TARGET NUMERAL</span>
-                            <span id="m3-numeral-display" class="text-5xl font-heading font-black text-deepblue">42</span>
+                    <div class="bg-emerald-50 border-4 border-emerald-200 rounded-3xl p-6 max-w-lg mx-auto space-y-4 text-center shadow-lg">
+                        <div class="bg-cloudwhite border-2 border-emerald-300 p-4 rounded-2xl shadow-inner space-y-2">
+                            <span class="text-xs text-emerald-700 font-bold uppercase tracking-wider block">✍️ Complete the Sentence Log:</span>
+                            <p id="m3-sentence-prompt" class="text-lg font-heading font-bold text-deepblue">
+                                "The wooden bridge has <span class="underline text-coralpink font-black">47</span> steps."
+                            </p>
                         </div>
 
                         <div class="space-y-2">
-                            <label for="m3-input" class="text-xs text-slate-600 block font-bold">Type the word in English:</label>
+                            <label for="m3-input" class="text-xs text-slate-600 block font-bold">Type the number word in English:</label>
                             <div class="flex gap-2">
-                                <input type="text" id="m3-input" placeholder="e.g. forty-two" autocomplete="off"
-                                       class="w-full bg-cloudwhite border-3 border-emerald-300 text-deepblue font-heading text-center text-2xl py-3 rounded-2xl outline-none focus:border-coralpink transition shadow-inner">
+                                <input type="text" id="m3-input" placeholder="e.g. forty-seven" autocomplete="off"
+                                       class="w-full bg-cloudwhite border-3 border-emerald-300 text-deepblue font-heading text-center text-xl sm:text-2xl py-3 rounded-2xl outline-none focus:border-coralpink transition shadow-inner">
                                 <button onclick="insertM3Hyphen()" class="bg-sunyellow hover:bg-amber-400 text-amber-950 font-heading font-bold px-4 rounded-2xl text-xl shadow" title="Insert hyphen (-)">-</button>
                             </div>
                         </div>
@@ -651,18 +707,17 @@
                     <div id="m3-feedback" class="hidden p-4 rounded-2xl text-center font-heading font-bold text-base max-w-md mx-auto"></div>
                 </div>
 
-                <!-- GAME 4: ECHO CAVE (ALWAYS VISIBLE PROMINENT MIC BUTTON & SIMULATOR) -->
+                <!-- GAME 4: ECHO CAVE (ORAL INTERACTION & REAL SPEECH) -->
                 <div id="game-m4" class="hidden space-y-6">
-                    
                     <div class="text-center space-y-1">
                         <div class="flex items-center justify-center space-x-2">
                             <span class="bg-purple-100 text-purple-800 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Mission 4 • Round <span id="m4-round">1</span>/6</span>
-                            <span id="m4-mode-badge" class="bg-amber-100 text-amber-900 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Phase 1: Silly Voice Repeater</span>
+                            <span id="m4-mode-badge" class="bg-amber-100 text-amber-900 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase">Oral Interaction Studio</span>
                         </div>
                         <h3 class="text-2xl sm:text-3xl font-heading font-black text-deepblue">🎙️ Echo Cave Real Speaking Studio</h3>
                     </div>
 
-                    <!-- Silly Voice Mode Selector -->
+                    <!-- Silly Voice Selector -->
                     <div id="m4-voice-selector-box" class="space-y-2 max-w-xl mx-auto">
                         <span class="text-xs font-bold text-purple-900 uppercase tracking-wider block text-center">1. Choose a Character Echo Voice:</span>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -681,30 +736,30 @@
                         </div>
                     </div>
 
-                    <!-- Target Card -->
+                    <!-- Target Scene Card -->
                     <div class="text-center space-y-3 bg-cloudwhite p-6 rounded-3xl border-4 border-purple-300 shadow-inner max-w-xl mx-auto relative overflow-hidden">
-                        <span id="m4-prompt-category" class="text-xs text-purple-600 font-bold uppercase tracking-wider block">Target Pronunciation</span>
-                        <div id="m4-target-number" class="text-6xl font-heading font-black text-coralpink drop-shadow">14</div>
-                        <div id="m4-target-word" class="text-2xl font-heading font-bold text-deepblue capitalize">fourteen</div>
+                        <span id="m4-prompt-category" class="text-xs text-purple-600 font-bold uppercase tracking-wider block">Contextual Prompt</span>
+                        <div id="m4-target-number" class="text-3xl font-heading font-black text-coralpink drop-shadow">"How old is Maya?"</div>
+                        <div id="m4-target-word" class="text-xl font-heading font-bold text-deepblue capitalize">She is fourteen (14)</div>
                         
                         <div id="m4-realtalk-visual" class="hidden flex flex-wrap justify-center gap-1 bg-amber-50 p-3 rounded-2xl border border-amber-200 max-h-28 overflow-y-auto"></div>
 
                         <div>
                             <button onclick="playM4Audio()" class="bg-coralpink hover:bg-rose-500 text-cloudwhite text-sm font-heading font-bold px-6 py-2 rounded-full shadow-md transition inline-flex items-center space-x-2">
-                                <span>🔊 Listen to Model (<span id="m4-voice-name">Robot</span>)</span>
+                                <span>🔊 Listen Scene Prompt (<span id="m4-voice-name">Robot</span>)</span>
                             </button>
                         </div>
                     </div>
 
-                    <!-- PROMINENT ALWAYS-VISIBLE "PRESS TO SPEAK" MIC ZONE -->
+                    <!-- PROMINENT ALWAYS-VISIBLE MIC ZONE -->
                     <div class="bg-gradient-to-b from-purple-50 to-indigo-50 p-6 rounded-3xl border-4 border-purple-400 space-y-5 text-center shadow-xl max-w-xl mx-auto">
                         
                         <div class="space-y-1">
                             <span class="text-xs font-black text-purple-900 uppercase tracking-widest block">2. SPEAKING INTERACTION:</span>
-                            <p class="text-xs text-slate-600 font-bold">Press the big microphone button below and speak out loud!</p>
+                            <p class="text-xs text-slate-600 font-bold">Press the microphone button below and speak out loud in English!</p>
                         </div>
 
-                        <!-- Giant Unmissable Mic Button -->
+                        <!-- Mic Button -->
                         <div class="flex flex-col items-center justify-center space-y-3">
                             <div class="relative">
                                 <div id="mic-pulse-ring" class="hidden absolute inset-0 rounded-full bg-rose-400 pulse-ring-active"></div>
@@ -717,7 +772,7 @@
                             <span id="real-mic-label" class="font-heading font-black text-purple-950 text-lg">Click Mic to Talk!</span>
                         </div>
 
-                        <!-- Live Waveform Indicator -->
+                        <!-- Waveform Indicator -->
                         <div id="mic-audio-waves" class="hidden flex justify-center items-center space-x-1.5 h-8">
                             <div class="mic-bar"></div>
                             <div class="mic-bar"></div>
@@ -726,21 +781,19 @@
                             <div class="mic-bar"></div>
                         </div>
 
-                        <!-- Live Transcript Display -->
+                        <!-- Live Transcript -->
                         <div class="bg-cloudwhite p-3 rounded-2xl border-2 border-purple-200 text-sm font-semibold shadow-inner">
                             <span class="text-xs text-purple-600 font-bold block uppercase">Nico Heard (Speech Recognition):</span>
                             <span id="nico-transcript" class="font-heading font-bold text-deepblue text-lg italic">"...Press mic and talk!"</span>
                         </div>
 
-                        <!-- FAILSAFE / DEMO VOICE CHIPS (Always active for testing/sandbox previews!) -->
+                        <!-- FAILSAFE / DEMO VOICE CHIPS -->
                         <div class="border-t border-purple-200 pt-3 space-y-2">
-                            <span class="text-[11px] font-bold text-slate-600 uppercase block">Instant Voice Simulation (If mic blocked or for testing):</span>
-                            <div id="m4-sim-chips" class="flex flex-wrap justify-center gap-2">
-                                <!-- Dynamic chips populated per round -->
-                            </div>
+                            <span class="text-[11px] font-bold text-slate-600 uppercase block">Instant Voice Simulation (For testing or mic fallback):</span>
+                            <div id="m4-sim-chips" class="flex flex-wrap justify-center gap-2"></div>
                         </div>
 
-                        <!-- Audio Recorder (MediaRecorder) -->
+                        <!-- Audio Recorder -->
                         <div class="border-t border-purple-200 pt-3 space-y-2">
                             <span class="text-[11px] font-bold text-slate-600 uppercase block">Record & Hear Your Own Voice Clip:</span>
                             <div class="flex flex-wrap justify-center gap-2">
@@ -753,9 +806,8 @@
                             </div>
                         </div>
 
-                        <!-- Self-Check Fallback -->
                         <div>
-                            <button onclick="simulateVoiceInput(state.missions[4].word)" class="text-xs text-slate-500 underline hover:text-deepblue font-bold">
+                            <button onclick="simulateVoiceInput(state.missions[4].phrase)" class="text-xs text-slate-500 underline hover:text-deepblue font-bold">
                                 🚫 Self-Check ("I said it out loud!")
                             </button>
                         </div>
@@ -847,13 +899,188 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Scenario 3 -->
+                    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-sky-800 uppercase tracking-wider">Scenario 3 • Phone & Rescue Radio Number</span>
+                            <button onclick="playDialogueAudio('What is your rescue radio number?', 'My number is twenty-four, thirty-eight!')" class="bg-sky-500 hover:bg-sky-600 text-cloudwhite text-xs font-heading font-bold px-3 py-1.5 rounded-full flex items-center space-x-1 shadow">
+                                <span>🔊 Listen Scene</span>
+                            </button>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-12 h-12 bg-sky-500 rounded-2xl flex items-center justify-center text-2xl shadow flex-shrink-0 text-cloudwhite font-heading font-bold">👦</div>
+                                <div class="bg-cloudwhite p-4 rounded-2xl rounded-tl-none border border-sky-200 text-sm text-deepblue max-w-md shadow-sm">
+                                    <span class="font-bold text-sky-700 block text-xs">Leo asks:</span>
+                                    "What is your camp phone number?" (24 - 38)
+                                </div>
+                            </div>
+                            <div class="ml-10 sm:ml-14 space-y-2">
+                                <span class="text-xs text-slate-500 font-bold block">Select the matching phone number response:</span>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <button onclick="checkDialogueChoice(this, true, 'Awesome! 24-38 is twenty-four, thirty-eight!')" class="bg-cloudwhite hover:bg-sky-100 border-2 border-sky-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        A) "It is twenty-four, thirty-eight." ✅
+                                    </button>
+                                    <button onclick="checkDialogueChoice(this, false, 'Watch the order! 42 is forty-two, not twenty-four!')" class="bg-cloudwhite hover:bg-sky-100 border-2 border-sky-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        B) "It is forty-two, thirty-eight."
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 4 -->
+                    <div class="bg-purple-50 border-2 border-purple-200 rounded-3xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-purple-800 uppercase tracking-wider">Scenario 4 • School Bus & Classroom</span>
+                            <button onclick="playDialogueAudio('Which school bus do you take?', 'I take bus number fifteen, and my classroom is room thirty-two!')" class="bg-purple-600 hover:bg-purple-700 text-cloudwhite text-xs font-heading font-bold px-3 py-1.5 rounded-full flex items-center space-x-1 shadow">
+                                <span>🔊 Listen Scene</span>
+                            </button>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-12 h-12 bg-purple-600 rounded-2xl flex items-center justify-center text-2xl shadow flex-shrink-0 text-cloudwhite font-heading font-bold">🚌</div>
+                                <div class="bg-cloudwhite p-4 rounded-2xl rounded-tl-none border border-purple-200 text-sm text-deepblue max-w-md shadow-sm">
+                                    <span class="font-bold text-purple-700 block text-xs">Teacher Flor asks:</span>
+                                    "Which bus do you ride, and what is your classroom number?" (Bus #15 • Room #32)
+                                </div>
+                            </div>
+                            <div class="ml-10 sm:ml-14 space-y-2">
+                                <span class="text-xs text-slate-500 font-bold block">Select your answer:</span>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <button onclick="checkDialogueChoice(this, false, 'Fifty is 50! Bus #15 is fifteen!')" class="bg-cloudwhite hover:bg-purple-100 border-2 border-purple-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        A) "Bus fifty and classroom twenty-three."
+                                    </button>
+                                    <button onclick="checkDialogueChoice(this, true, 'Super! Bus fifteen (15) and classroom thirty-two (32)!')" class="bg-cloudwhite hover:bg-purple-100 border-2 border-purple-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        B) "Bus fifteen and classroom thirty-two." ✅
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 5 -->
+                    <div class="bg-rose-50 border-2 border-rose-200 rounded-3xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-rose-800 uppercase tracking-wider">Scenario 5 • Buying Fruit at the Island Shop</span>
+                            <button onclick="playDialogueAudio('How much are the pineapples?', 'They are forty-eight gold coins!')" class="bg-coralpink hover:bg-rose-600 text-cloudwhite text-xs font-heading font-bold px-3 py-1.5 rounded-full flex items-center space-x-1 shadow">
+                                <span>🔊 Listen Scene</span>
+                            </button>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-12 h-12 bg-coralpink rounded-2xl flex items-center justify-center text-2xl shadow flex-shrink-0 text-cloudwhite font-heading font-bold">🍍</div>
+                                <div class="bg-cloudwhite p-4 rounded-2xl rounded-tl-none border border-rose-200 text-sm text-deepblue max-w-md shadow-sm">
+                                    <span class="font-bold text-rose-700 block text-xs">Shopkeeper asks:</span>
+                                    "How much is this basket of pineapples?" (Price tag: 48 coins)
+                                </div>
+                            </div>
+                            <div class="ml-10 sm:ml-14 space-y-2">
+                                <span class="text-xs text-slate-500 font-bold block">Select your answer:</span>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <button onclick="checkDialogueChoice(this, true, 'Yes! 48 is forty-eight gold coins!')" class="bg-cloudwhite hover:bg-rose-100 border-2 border-rose-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        A) "It is forty-eight gold coins." ✅
+                                    </button>
+                                    <button onclick="checkDialogueChoice(this, false, 'Eighteen is 18! 48 is forty-eight!')" class="bg-cloudwhite hover:bg-rose-100 border-2 border-rose-300 text-left p-3 rounded-xl text-xs font-bold text-deepblue transition">
+                                        B) "It is eighteen gold coins."
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
 
         <!-- ===================================================================
-             SECTION 5: EXPLORER CERTIFICATE
+             SECTION 5: INTEGRAL MULTI-SKILL FORMATIVE ASSESSMENT
+             =================================================================== -->
+        <section id="section-assessment" class="hidden space-y-6">
+            <div class="bg-cloudwhite rounded-3xl p-6 border-4 border-indigo-300 shadow-xl space-y-6">
+                <div class="border-b border-indigo-100 pb-4">
+                    <span class="bg-indigo-100 text-indigo-900 font-heading text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest border border-indigo-200">
+                        LabINNOVA • Formative Skill Evaluation
+                    </span>
+                    <h2 class="text-3xl font-heading font-black text-deepblue mt-2">
+                        📊 Integral Multi-Skill Evaluation Dashboard
+                    </h2>
+                    <p class="text-slate-600 font-semibold text-sm mt-1">
+                        Comprehensive assessment evaluating how students use numbers 1–50 across all four language skills in context.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Skill 1 -->
+                    <div class="bg-rose-50 border-2 border-rose-200 p-4 rounded-2xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl">🎧</span>
+                            <span class="text-xs font-bold text-rose-700 uppercase">Skill 1</span>
+                        </div>
+                        <h4 class="font-heading font-bold text-deepblue text-base">Listening in Context</h4>
+                        <p class="text-xs text-slate-600">Understands numbers in audio mini-stories (lockers, ages, items).</p>
+                        <div class="w-full bg-rose-200 rounded-full h-3 overflow-hidden">
+                            <div id="sk-bar-1" class="bg-rose-500 h-full w-0 transition-all duration-500"></div>
+                        </div>
+                        <span id="sk-txt-1" class="text-[11px] font-bold text-rose-900 block">Status: Practice Started</span>
+                    </div>
+
+                    <!-- Skill 2 -->
+                    <div class="bg-amber-50 border-2 border-amber-200 p-4 rounded-2xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl">📖</span>
+                            <span class="text-xs font-bold text-amber-800 uppercase">Skill 2</span>
+                        </div>
+                        <h4 class="font-heading font-bold text-deepblue text-base">Reading Clues</h4>
+                        <p class="text-xs text-slate-600">Reads written number words inside adventure log clues.</p>
+                        <div class="w-full bg-amber-200 rounded-full h-3 overflow-hidden">
+                            <div id="sk-bar-2" class="bg-amber-500 h-full w-0 transition-all duration-500"></div>
+                        </div>
+                        <span id="sk-txt-2" class="text-[11px] font-bold text-amber-900 block">Status: Practice Started</span>
+                    </div>
+
+                    <!-- Skill 3 -->
+                    <div class="bg-emerald-50 border-2 border-emerald-200 p-4 rounded-2xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl">✍️</span>
+                            <span class="text-xs font-bold text-emerald-800 uppercase">Skill 3</span>
+                        </div>
+                        <h4 class="font-heading font-bold text-deepblue text-base">Contextual Writing</h4>
+                        <p class="text-xs text-slate-600">Writes hyphenated number words to complete real sentences.</p>
+                        <div class="w-full bg-emerald-200 rounded-full h-3 overflow-hidden">
+                            <div id="sk-bar-3" class="bg-emeraldgreen h-full w-0 transition-all duration-500"></div>
+                        </div>
+                        <span id="sk-txt-3" class="text-[11px] font-bold text-emerald-900 block">Status: Practice Started</span>
+                    </div>
+
+                    <!-- Skill 4 -->
+                    <div class="bg-purple-50 border-2 border-purple-200 p-4 rounded-2xl space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl">🗣️</span>
+                            <span class="text-xs font-bold text-purple-800 uppercase">Skill 4</span>
+                        </div>
+                        <h4 class="font-heading font-bold text-deepblue text-base">Oral Interaction</h4>
+                        <p class="text-xs text-slate-600">Speaks numbers in communicative phrases with correct stress.</p>
+                        <div class="w-full bg-purple-200 rounded-full h-3 overflow-hidden">
+                            <div id="sk-bar-4" class="bg-purple-600 h-full w-0 transition-all duration-500"></div>
+                        </div>
+                        <span id="sk-txt-4" class="text-[11px] font-bold text-purple-900 block">Status: Practice Started</span>
+                    </div>
+                </div>
+
+                <div class="bg-indigo-50 border-2 border-indigo-200 p-5 rounded-2xl space-y-2">
+                    <h4 class="font-heading font-bold text-indigo-950 text-base">💡 Formative Feedback & Progress Summary:</h4>
+                    <p id="assessment-summary-text" class="text-xs sm:text-sm text-indigo-900 font-semibold leading-relaxed">
+                        Play all 4 island missions to build complete communicative mastery in Listening, Reading, Writing, and Speaking!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===================================================================
+             SECTION 6: EXPLORER CERTIFICATE
              =================================================================== -->
         <section id="section-certificate" class="hidden space-y-6">
             <div class="text-center space-y-2 no-print">
@@ -866,7 +1093,6 @@
                 </button>
             </div>
 
-            <!-- Printable Canvas -->
             <div id="printable-certificate" class="bg-cloudwhite text-deepblue border-8 border-purple-600 rounded-3xl p-8 sm:p-12 shadow-2xl max-w-3xl mx-auto space-y-8 relative overflow-hidden">
                 <div class="absolute top-3 left-3 text-3xl">⭐</div>
                 <div class="absolute top-3 right-3 text-3xl">⭐</div>
@@ -891,7 +1117,7 @@
                         Super Student
                     </h2>
                     <p class="text-sm font-semibold text-slate-700 max-w-lg mx-auto leading-relaxed">
-                        for successfully identifying, pronouncing, reading, and writing English numbers from 1 to 50, completing all 4 island missions with excellence!
+                        for successfully identifying, pronouncing, reading, writing, and speaking English numbers from 1 to 50 in real communicative situations!
                     </p>
 
                     <div class="flex items-center justify-center space-x-6 pt-4">
@@ -909,14 +1135,14 @@
                 <div class="border-t-2 border-slate-200 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
                     <div class="space-y-1 text-center sm:text-left">
                         <p class="font-bold text-deepblue">Educational Design Authors (LabINNOVA):</p>
-                        <p>Deisy T. Martinez V. • Derly X. Cruz S.</p>
-                        <p>Diana P. Palencia A. • Angie V. Soche S. • Karen X. Arcos G.</p>
+                        <p>Deisy Tatiana Martinez Vanegas • Derly Xiomara Cruz Sánchez</p>
+                        <p>Diana Patricia Palencia Arias • Angie Viviana Soche Sanchez • Karen Ximena Arcos Guerrero</p>
                     </div>
                     <div class="text-center sm:text-right space-y-1">
                         <p class="font-bold text-deepblue">Course & Support Teacher:</p>
-                        <p>Testing And Evaluation In ELT</p>
-                        <p>Support Teacher: Flor Marina Manrique S.</p>
-                        <p id="cert-date" class="text-[10px] text-slate-400 font-mono mt-1">Date: 2026-11-21</p>
+                        <p>Testing And Evaluation In Elt</p>
+                        <p>Support Teacher: Flor Marina Manrique Sanchez</p>
+                        <p id="cert-date" class="text-[10px] text-slate-400 font-mono mt-1">Date: 2026-12-03</p>
                     </div>
                 </div>
             </div>
@@ -933,9 +1159,7 @@
 
     <!-- JAVASCRIPT APPLICATION LOGIC -->
     <script>
-        /* ==========================================================================
-           STATE & DICTIONARY
-           ========================================================================== */
+        /* STATE & DICTIONARY */
         const state = {
             explorerName: 'Super Student',
             stars: 0,
@@ -949,11 +1173,12 @@
             mediaRecorder: null,
             audioChunks: [],
             recordedVoiceUrl: null,
+            skillProgress: { 1: 0, 2: 0, 3: 0, 4: 0 },
             missions: {
-                1: { round: 1, maxRounds: 6, target: 0, options: [] },
+                1: { round: 1, maxRounds: 6, target: 0, contextText: '', options: [] },
                 2: { round: 1, maxRounds: 6, target: 0, clue: '', options: [] },
-                3: { round: 1, maxRounds: 6, target: 0, word: '' },
-                4: { round: 1, maxRounds: 6, target: 0, word: '', phrase: '', isRealTalk: false }
+                3: { round: 1, maxRounds: 6, target: 0, word: '', sentence: '' },
+                4: { round: 1, maxRounds: 6, target: 0, word: '', promptText: '', phrase: '', icon: '', visualCount: 0, isRealTalk: false }
             }
         };
 
@@ -970,11 +1195,63 @@
             46: "forty-six", 47: "forty-seven", 48: "forty-eight", 49: "forty-nine", 50: "fifty"
         };
 
-        const visualIcons = ['🎈', '⭐', '💎', '🍎', '🤖', '🚗', '🚀', '🐱', '🍦'];
+        /* 100% COHERENT 1–50 CONTEXTUAL DICTIONARY (SENTENCE + NOUN + MATCHING EMOJI) */
+        const numberContextData = {
+            1:  { icon: '🤖', nounSingular: 'robot', nounPlural: 'robots', sentence: 'There is one friendly robot on the island.' },
+            2:  { icon: '🎒', nounSingular: 'backpack', nounPlural: 'backpacks', sentence: 'There are two blue backpacks in the classroom.' },
+            3:  { icon: '🐱', nounSingular: 'cat', nounPlural: 'cats', sentence: 'I see three cute cats in the garden.' },
+            4:  { icon: '⚽', nounSingular: 'soccer ball', nounPlural: 'soccer balls', sentence: 'There are four soccer balls at school.' },
+            5:  { icon: '🍎', nounSingular: 'apple', nounPlural: 'apples', sentence: 'There are five red apples in my lunchbox.' },
+            6:  { icon: '✏️', nounSingular: 'pencil', nounPlural: 'pencils', sentence: 'I have six yellow pencils on my desk.' },
+            7:  { icon: '🦋', nounSingular: 'butterfly', nounPlural: 'butterflies', sentence: 'Look! There are seven butterflies in the park.' },
+            8:  { icon: '📚', nounSingular: 'book', nounPlural: 'books', sentence: 'There are eight story books on the shelf.' },
+            9:  { icon: '🧁', nounSingular: 'cupcake', nounPlural: 'cupcakes', sentence: 'Maya is nine years old and has nine cupcakes!' },
+            10: { icon: '🎈', nounSingular: 'balloon', nounPlural: 'balloons', sentence: 'Leo is ten years old and has ten party balloons!' },
+            11: { icon: '🐸', nounSingular: 'frog', nounPlural: 'frogs', sentence: 'There are eleven green frogs near the river.' },
+            12: { icon: '🍪', nounSingular: 'cookie', nounPlural: 'cookies', sentence: 'There are twelve chocolate cookies on the plate.' },
+            13: { icon: '🌟', nounSingular: 'star', nounPlural: 'stars', sentence: 'I see thirteen bright stars in the night sky.' },
+            14: { icon: '🍓', nounSingular: 'strawberry', nounPlural: 'strawberries', sentence: 'There are fourteen sweet strawberries in the bowl.' },
+            15: { icon: '💎', nounSingular: 'gem', nounPlural: 'gems', sentence: 'Nico found fifteen shiny gems in the cave!' },
+            16: { icon: '🐠', nounSingular: 'fish', nounPlural: 'fish', sentence: 'There are sixteen colorful fish in the ocean.' },
+            17: { icon: '🖍️', nounSingular: 'crayon', nounPlural: 'crayons', sentence: 'I have seventeen crayons in my art box.' },
+            18: { icon: '🍌', nounSingular: 'banana', nounPlural: 'bananas', sentence: 'There are eighteen yellow bananas for the monkeys.' },
+            19: { icon: '⭐', nounSingular: 'star', nounPlural: 'stars', sentence: 'There are nineteen golden stars on our treasure map!' },
+            20: { icon: '🪙', nounSingular: 'gold coin', nounPlural: 'gold coins', sentence: 'We have twenty gold coins in the chest.' },
+            21: { icon: '🐢', nounSingular: 'turtle', nounPlural: 'turtles', sentence: 'There are twenty-one baby turtles on the beach.' },
+            22: { icon: '🍊', nounSingular: 'orange', nounPlural: 'oranges', sentence: 'There are twenty-two juicy oranges in the basket.' },
+            23: { icon: '🚀', nounSingular: 'rocket', nounPlural: 'rockets', sentence: 'Nico built twenty-three mini space rockets!' },
+            24: { icon: '🌸', nounSingular: 'flower', nounPlural: 'flowers', sentence: 'There are twenty-four pink flowers in the garden.' },
+            25: { icon: '🍬', nounSingular: 'candy', nounPlural: 'candies', sentence: 'There are twenty-five sweet candies in the jar.' },
+            26: { icon: '🐝', nounSingular: 'bee', nounPlural: 'bees', sentence: 'I see twenty-six busy bees making honey.' },
+            27: { icon: '👣', nounSingular: 'step', nounPlural: 'steps', sentence: 'There are twenty-seven steps up to the treehouse.' },
+            28: { icon: ' seashells', nounSingular: 'seashell', nounPlural: 'seashells', sentence: 'Maya collected twenty-eight seashells by the sea.' },
+            29: { icon: '🍇', nounSingular: 'grape', nounPlural: 'grapes', sentence: 'There are twenty-nine purple grapes for snack time.' },
+            30: { icon: '🚗', nounSingular: 'toy car', nounPlural: 'toy cars', sentence: 'There are thirty fast toy cars in the race!' },
+            31: { icon: '🍁', nounSingular: 'leaf', nounPlural: 'leaves', sentence: 'There are thirty-one autumn leaves on the path.' },
+            32: { icon: '🎲', nounSingular: 'dice', nounPlural: 'dice', sentence: 'We use thirty-two game dice for the board game.' },
+            33: { icon: '🦜', nounSingular: 'parrot', nounPlural: 'parrots', sentence: 'There are thirty-three tropical parrots in the trees.' },
+            34: { icon: '🍉', nounSingular: 'watermelon slice', nounPlural: 'watermelon slices', sentence: 'There are thirty-four watermelon slices for our class.' },
+            35: { icon: '🔑', nounSingular: 'key', nounPlural: 'keys', sentence: 'Nico has thirty-five island keys in his workshop.' },
+            36: { icon: '🧸', nounSingular: 'teddy bear', nounPlural: 'teddy bears', sentence: 'There are thirty-six teddy bears in the toy store.' },
+            37: { icon: '🥕', nounSingular: 'carrot', nounPlural: 'carrots', sentence: 'There are thirty-seven crunchy carrots for the rabbits.' },
+            38: { icon: '🔒', nounSingular: 'locker', nounPlural: 'lockers', sentence: 'There are thirty-eight school lockers in the hallway.' },
+            39: { icon: '🐞', nounSingular: 'ladybug', nounPlural: 'ladybugs', sentence: 'I see thirty-nine little ladybugs on the green leaf.' },
+            40: { icon: '⛵', nounSingular: 'sailboat', nounPlural: 'sailboats', sentence: 'There are forty white sailboats on the blue lake.' },
+            41: { icon: '🍒', nounSingular: 'cherry', nounPlural: 'cherries', sentence: 'There are forty-one red cherries in the fruit bowl.' },
+            42: { icon: '🧩', nounSingular: 'puzzle piece', nounPlural: 'puzzle pieces', sentence: 'There are forty-two puzzle pieces on the table.' },
+            43: { icon: '🦆', nounSingular: 'duck', nounPlural: 'ducks', sentence: 'There are forty-three yellow ducks swimming in the pond.' },
+            44: { icon: '🍦', nounSingular: 'ice cream cone', nounPlural: 'ice cream cones', sentence: 'There are forty-four ice cream cones for the party!' },
+            45: { icon: '💎', nounSingular: 'crystal', nounPlural: 'crystals', sentence: 'We discovered forty-five blue crystals in the cave.' },
+            46: { icon: '🚲', nounSingular: 'bicycle', nounPlural: 'bicycles', sentence: 'There are forty-six bicycles parked outside the school.' },
+            47: { icon: '🪵', nounSingular: 'bridge plank', nounPlural: 'bridge planks', sentence: 'The adventure bridge has forty-seven wooden planks.' },
+            48: { icon: '🍍', nounSingular: 'pineapple', nounPlural: 'pineapples', sentence: 'There are forty-eight fresh pineapples on the island.' },
+            49: { icon: '🐟', nounSingular: 'blue fish', nounPlural: 'blue fish', sentence: 'There are forty-nine blue fish swimming together.' },
+            50: { icon: '🏆', nounSingular: 'trophy', nounPlural: 'trophies', sentence: 'Congratulations! There are fifty golden trophies for our team!' }
+        };
+        numberContextData[28].icon = '🐚';
+        numberContextData[28].nounPlural = 'seashells';
 
-        /* ==========================================================================
-           AUDIO SYNTHESIS & SPEECH ENGINE
-           ========================================================================== */
+        /* AUDIO SYNTHESIS & SPEECH ENGINE */
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         let audioCtxInstance = null;
 
@@ -1047,7 +1324,6 @@
             if ('speechSynthesis' in window) {
                 window.speechSynthesis.cancel();
 
-                // Clean text for speech synthesis engine so it speaks natural English words without hyphens or literal dashes
                 let cleanText = text
                     .replace(/thir-TEEN/gi, "thirteen")
                     .replace(/THIR-ty/gi, "thirty")
@@ -1055,7 +1331,7 @@
                     .replace(/FOR-ty/gi, "forty")
                     .replace(/fif-TEEN/gi, "fifteen")
                     .replace(/FIF-ty/gi, "fifty")
-                    .replace(/-/g, " "); // Convert any hyphens (e.g. twenty-one -> twenty one) into a space for smooth natural pronunciation
+                    .replace(/-/g, " ");
 
                 const utterance = new SpeechSynthesisUtterance(cleanText);
                 utterance.lang = 'en-US';
@@ -1083,15 +1359,15 @@
 
         function testAudioVoice() {
             playSound('win');
-            speakText(`Hello ${state.explorerName}! Welcome to Number Quest 1 to 50!`);
+            speakText(`Hello ${state.explorerName}! Welcome to Number Quest 1 to 50: Adventure with Numbers!`);
         }
 
         function toggleVoiceSpeed() {
             playSound('click');
             const btn = document.getElementById('speed-toggle-btn');
             if (state.voiceSpeed === 1.0) {
-                state.voiceSpeed = 0.7;
-                btn.innerHTML = `<span>🐢 Slow Speed (0.7x)</span>`;
+                state.voiceSpeed = 0.75;
+                btn.innerHTML = `<span>🐢 Slow Speed (0.75x)</span>`;
                 btn.className = "bg-amber-100 text-amber-900 border border-amber-300 font-heading font-bold text-xs px-3 py-1.5 rounded-xl flex items-center space-x-1 shadow-sm";
                 speakText("Slow voice speed activated!");
             } else {
@@ -1102,16 +1378,14 @@
             }
         }
 
-        /* ==========================================================================
-           NAVIGATION & UI HELPERS
-           ========================================================================== */
+        /* NAVIGATION & UI HELPERS */
         function switchSection(secId) {
             playSound('click');
             stopChant();
             stopSpeechRecognition();
             state.currentSection = secId;
 
-            ['explore', 'teen-ty', 'missions', 'realtalk', 'certificate'].forEach(id => {
+            ['explore', 'teen-ty', 'missions', 'realtalk', 'assessment', 'certificate'].forEach(id => {
                 const el = document.getElementById(`section-${id}`);
                 const btn = document.getElementById(`nav-btn-${id}`);
                 if (el) el.classList.add('hidden');
@@ -1129,6 +1403,7 @@
                 targetBtn.classList.add('bg-coralpink', 'text-cloudwhite');
             }
 
+            if (secId === 'assessment') updateAssessmentDashboard();
             if (secId === 'certificate') updateCertificateView();
         }
 
@@ -1138,15 +1413,16 @@
             if (certName) certName.innerText = state.explorerName;
         }
 
-        function addStars(num) {
+        function addStars(num, skillId = null) {
             state.stars += num;
+            if (skillId && state.skillProgress[skillId] !== undefined) {
+                state.skillProgress[skillId] = Math.min(100, state.skillProgress[skillId] + 20);
+            }
             document.getElementById('star-count').innerText = state.stars;
             document.getElementById('cert-stars').innerText = state.stars;
         }
 
-        /* ==========================================================================
-           1–50 GRID & FLASHCARDS
-           ========================================================================== */
+        /* 1–50 GRID & FLASHCARDS WITH 100% MATCHING OBJECTS & SENTENCES */
         function buildNumberGrid() {
             const grid = document.getElementById('number-grid');
             if (!grid) return;
@@ -1164,13 +1440,15 @@
                 const card = document.createElement('button');
                 card.id = `grid-num-${i}`;
                 const colorClass = bgColors[(i - 1) % bgColors.length];
-                card.className = `${colorClass} border-2 rounded-2xl p-2 sm:p-3 text-center transition flex flex-col items-center justify-center space-y-1 group transform hover:scale-105 shadow-sm`;
+                card.className = `${colorClass} border-2 rounded-2xl p-2 sm:p-3 text-center transition flex flex-col items-center justify-center space-y-0.5 group transform hover:scale-105 shadow-sm`;
                 
                 const word = numberWordsMap[i];
+                const ctxItem = numberContextData[i];
                 card.onclick = () => openFlashcard(i);
 
                 card.innerHTML = `
-                    <span class="text-2xl sm:text-3xl font-heading font-black group-hover:scale-110 transition-transform">${i}</span>
+                    <span class="text-[10px] leading-none opacity-80">${ctxItem.icon}</span>
+                    <span class="text-2xl sm:text-3xl font-heading font-black group-hover:scale-110 transition-transform leading-tight">${i}</span>
                     <span class="text-[10px] sm:text-xs font-bold truncate max-w-full capitalize">${word}</span>
                 `;
                 grid.appendChild(card);
@@ -1211,32 +1489,43 @@
         function openFlashcard(num) {
             playSound('pop');
             const word = numberWordsMap[num];
-            speakText(`${num}. ${word}`);
+            const ctxItem = numberContextData[num];
+            const sentence = ctxItem.sentence;
+            const nounLabel = num === 1 ? ctxItem.nounSingular : ctxItem.nounPlural;
+
+            speakText(`${word}. ${sentence}`);
 
             const modal = document.getElementById('flashcard-modal');
             document.getElementById('fc-numeral').innerText = num;
             document.getElementById('fc-word').innerText = word;
-            document.getElementById('fc-audio-btn').onclick = () => speakText(`${num}. ${word}`);
+            document.getElementById('fc-context-sentence').innerText = `"${sentence}"`;
+            document.getElementById('fc-audio-btn').onclick = () => speakText(`${word}. ${sentence}`);
 
             const hyphenNote = document.getElementById('fc-hyphen-note');
             if (num > 20 && num % 10 !== 0) {
-                hyphenNote.innerText = `💡 Grammar Tip: Put a hyphen (-) in "${word}"!`;
+                hyphenNote.innerText = `💡 Writing Tip: Use a hyphen (-) in "${word}"!`;
             } else if (num === 13 || num === 15 || num === 40) {
-                hyphenNote.innerText = `💡 Spelling Tip: Watch how "${word}" is spelled!`;
+                hyphenNote.innerText = `💡 Spelling Tip: Look closely at "${word}"!`;
             } else {
-                hyphenNote.innerText = `✨ Number ${num} on Number Island!`;
+                hyphenNote.innerText = `✨ ${num} ${nounLabel} in context!`;
             }
 
             const itemsContainer = document.getElementById('fc-items-grid');
-            document.getElementById('fc-quantity-label').innerText = `Visual Quantity (${num} items):`;
+            document.getElementById('fc-quantity-label').innerText = `Count the exact ${num} ${nounLabel} (grouped in rows of 10):`;
             itemsContainer.innerHTML = '';
 
-            const icon = visualIcons[num % visualIcons.length];
-            for (let i = 0; i < num; i++) {
-                const span = document.createElement('span');
-                span.className = 'text-xl';
-                span.innerText = icon;
-                itemsContainer.appendChild(span);
+            /* Render exact count grouped in neat rows of 10 for easy pedagogical counting */
+            for (let rowStart = 0; rowStart < num; rowStart += 10) {
+                const rowDiv = document.createElement('div');
+                rowDiv.className = 'flex items-center justify-center gap-1 bg-sky-50/70 px-2 py-1 rounded-lg border border-sky-100';
+                const rowEnd = Math.min(rowStart + 10, num);
+                for (let j = rowStart; j < rowEnd; j++) {
+                    const span = document.createElement('span');
+                    span.className = 'text-xl sm:text-2xl leading-none select-none';
+                    span.innerText = ctxItem.icon;
+                    rowDiv.appendChild(span);
+                }
+                itemsContainer.appendChild(rowDiv);
             }
 
             modal.classList.remove('hidden');
@@ -1286,9 +1575,7 @@
             }
         }
 
-        /* ==========================================================================
-           MISSIONS ENGINE
-           ========================================================================== */
+        /* CONTEXTUAL MISSIONS ENGINE */
         function startMission(mId) {
             playSound('click');
             document.getElementById('mission-hub').classList.add('hidden');
@@ -1319,23 +1606,32 @@
             else if (mId === 4) setupM4Round();
         }
 
-        /* MISSION 1: LISTENING */
-        const m1TargetsPool = [13, 30, 14, 40, 15, 50, 16, 26, 17, 37, 18, 8, 19, 9, 21, 12];
+        /* MISSION 1: LISTENING IN CONTEXT */
+        const m1ContextualData = [
+            { target: 38, text: "Hi! My secret locker on Number Island is number thirty-eight!" },
+            { target: 13, text: "Look! Nico's sister is thirteen years old." },
+            { target: 30, text: "Our explorer bus locker is number thirty." },
+            { target: 14, text: "Maya found fourteen glowing stars in the forest." },
+            { target: 40, text: "The pirate island gate is code number forty." },
+            { target: 25, text: "This magical island compass costs twenty-five coins." }
+        ];
+
         function setupM1Round() {
             const m = state.missions[1];
             document.getElementById('m1-round').innerText = m.round;
             document.getElementById('m1-feedback').className = 'hidden';
 
-            const target = m1TargetsPool[Math.floor(Math.random() * m1TargetsPool.length)];
-            m.target = target;
+            const currentData = m1ContextualData[(m.round - 1) % m1ContextualData.length];
+            m.target = currentData.target;
+            m.contextText = currentData.text;
 
-            let distractors = [target];
-            if (target === 13) distractors.push(30, 3, 33);
-            else if (target === 30) distractors.push(13, 3, 33);
-            else if (target === 14) distractors.push(40, 4, 24);
-            else if (target === 40) distractors.push(14, 4, 44);
-            else if (target === 15) distractors.push(50, 5, 25);
-            else if (target === 50) distractors.push(15, 5, 35);
+            document.getElementById('m1-context-text').innerText = `"${m.contextText}"`;
+
+            let distractors = [m.target];
+            if (m.target === 13) distractors.push(30, 3, 33);
+            else if (m.target === 30) distractors.push(13, 3, 33);
+            else if (m.target === 14) distractors.push(40, 4, 24);
+            else if (m.target === 40) distractors.push(14, 4, 44);
             else {
                 while (distractors.length < 4) {
                     const rnd = Math.floor(Math.random() * 50) + 1;
@@ -1343,7 +1639,6 @@
                 }
             }
             distractors.sort(() => Math.random() - 0.5);
-            m.options = distractors;
 
             const grid = document.getElementById('m1-balloons-grid');
             grid.innerHTML = '';
@@ -1361,7 +1656,7 @@
         }
 
         function playM1Audio() {
-            speakText(`Nico says: ${state.missions[1].target}!`);
+            speakText(state.missions[1].contextText);
         }
 
         function checkM1Choice(chosen, btn) {
@@ -1370,37 +1665,45 @@
             feedback.classList.remove('hidden');
 
             if (chosen === m.target) {
-                playSound('pop'); playSound('win'); addStars(10);
+                playSound('pop'); playSound('win'); addStars(10, 1);
                 btn.classList.add('opacity-0', 'scale-150');
 
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-emerald-100 text-emerald-900 border-2 border-emerald-300';
-                feedback.innerText = `🎉 Pop! Excellent! ${m.target} is correct! (+10 Stars)`;
+                feedback.innerText = `🎉 Pop! Excellent! ${m.target} is correct in context! (+10 Stars)`;
 
                 setTimeout(() => {
                     if (m.round < m.maxRounds) { m.round++; setupM1Round(); }
-                    else { feedback.innerText = `🏆 Mission 1 Completed! Balloon Champion!`; setTimeout(() => backToMissionHub(), 2000); }
+                    else { feedback.innerText = `🏆 Mission 1 Completed! Balloon Context Champion!`; setTimeout(() => backToMissionHub(), 2000); }
                 }, 1500);
             } else {
                 playSound('wrong');
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-rose-100 text-rose-900 border-2 border-rose-300';
-                feedback.innerText = `Oops! That was ${chosen}. Listen again for ${m.target}!`;
-                speakText(`Try again! Nico said ${m.target}`);
+                feedback.innerText = `Oops! That was ${chosen}. Listen again to the story context!`;
+                speakText(`Listen again! ${m.contextText}`);
             }
         }
 
-        /* MISSION 2: READING */
+        /* MISSION 2: READING CLUES IN CONTEXT */
+        const m2ContextualClues = [
+            { target: 42, clue: "The key to Maya's cave door is chest number forty-two." },
+            { target: 25, clue: "The island shop hat costs twenty-five gold coins." },
+            { target: 15, clue: "Maya's robot pet completed fifteen training levels." },
+            { target: 35, clue: "Open the chest with thirty-five step marks on the map." },
+            { target: 13, clue: "The secret rescue key is hidden in chest thirteen." },
+            { target: 50, clue: "The final golden chest is number fifty." }
+        ];
+
         function setupM2Round() {
             const m = state.missions[2];
             document.getElementById('m2-round').innerText = m.round;
             document.getElementById('m2-feedback').className = 'hidden';
 
-            const target = Math.floor(Math.random() * 50) + 1;
-            m.target = target;
-            const clueWord = numberWordsMap[target];
-            m.clue = clueWord;
-            document.getElementById('m2-clue-text').innerText = `"${clueWord}"`;
+            const currentData = m2ContextualClues[(m.round - 1) % m2ContextualClues.length];
+            m.target = currentData.target;
+            m.clue = currentData.clue;
+            document.getElementById('m2-clue-text').innerText = `"${m.clue}"`;
 
-            let options = [target];
+            let options = [m.target];
             while (options.length < 4) {
                 const rnd = Math.floor(Math.random() * 50) + 1;
                 if (!options.includes(rnd)) options.push(rnd);
@@ -1424,34 +1727,45 @@
             feedback.classList.remove('hidden');
 
             if (chosen === m.target) {
-                playSound('win'); addStars(10);
+                playSound('win'); addStars(10, 2);
                 btn.innerHTML = `<span class="text-5xl">💎</span><span class="text-xs text-emerald-700 font-bold uppercase">OPENED!</span><span class="text-4xl font-heading font-black text-emerald-800">${chosen}</span>`;
 
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-emerald-100 text-emerald-900 border-2 border-emerald-300';
-                feedback.innerText = `💎 Treasure Chest Unlocked! "${m.clue}" = ${m.target}! (+10 Stars)`;
+                feedback.innerText = `💎 Treasure Chest Unlocked! Chest ${m.target} matches the clue note! (+10 Stars)`;
 
                 setTimeout(() => {
                     if (m.round < m.maxRounds) { m.round++; setupM2Round(); }
-                    else { feedback.innerText = `🏆 Mission 2 Completed! Treasure Island Master!`; setTimeout(() => backToMissionHub(), 2000); }
+                    else { feedback.innerText = `🏆 Mission 2 Completed! Treasure Reading Master!`; setTimeout(() => backToMissionHub(), 2000); }
                 }, 1500);
             } else {
                 playSound('wrong');
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-rose-100 text-rose-900 border-2 border-rose-300';
-                feedback.innerText = `Oops! ${chosen} is written "${numberWordsMap[chosen]}". Read clue map again!`;
+                feedback.innerText = `Oops! ${chosen} is written "${numberWordsMap[chosen]}". Read clue note again!`;
             }
         }
 
-        /* MISSION 3: WRITING */
+        /* MISSION 3: CONTEXTUAL WRITING */
+        const m3ContextualSentences = [
+            { target: 47, sentence: "The wooden bridge has 47 steps." },
+            { target: 21, sentence: "Nico collected 21 shiny crystals." },
+            { target: 33, sentence: "Maya counted 33 wild parrots." },
+            { target: 14, sentence: "The submarine speed is 14 knots." },
+            { target: 28, sentence: "Our team earned 28 star badges." },
+            { target: 50, sentence: "The island journey is 50 miles." }
+        ];
+
         function setupM3Round() {
             const m = state.missions[3];
             document.getElementById('m3-round').innerText = m.round;
             document.getElementById('m3-feedback').className = 'hidden';
             document.getElementById('m3-input').value = '';
 
-            const target = Math.floor(Math.random() * 50) + 1;
-            m.target = target;
-            m.word = numberWordsMap[target];
-            document.getElementById('m3-numeral-display').innerText = target;
+            const currentData = m3ContextualSentences[(m.round - 1) % m3ContextualSentences.length];
+            m.target = currentData.target;
+            m.word = numberWordsMap[currentData.target];
+            m.sentence = currentData.sentence;
+
+            document.getElementById('m3-sentence-prompt').innerText = `"${m.sentence}"`;
         }
 
         function insertM3Hyphen() {
@@ -1476,31 +1790,34 @@
             feedback.classList.remove('hidden');
 
             if (inputVal === m.word) {
-                playSound('win'); addStars(10);
+                playSound('win'); addStars(10, 3);
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-emerald-100 text-emerald-900 border-2 border-emerald-300';
-                feedback.innerText = `🔓 Code Unlocked! ${m.target} = "${m.word}"! (+10 Stars)`;
+                feedback.innerText = `🔓 Code Unlocked! "${m.word}" (${m.target}) is written accurately! (+10 Stars)`;
+                speakText(`Awesome! ${m.sentence.replace(m.target, m.word)}`);
 
                 setTimeout(() => {
                     if (m.round < m.maxRounds) { m.round++; setupM3Round(); }
-                    else { feedback.innerText = `🏆 Mission 3 Completed! Spy Code Breaker!`; setTimeout(() => backToMissionHub(), 2000); }
-                }, 1500);
+                    else { feedback.innerText = `🏆 Mission 3 Completed! Master Secret Code Writer!`; setTimeout(() => backToMissionHub(), 2000); }
+                }, 1600);
             } else {
                 playSound('wrong');
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-rose-100 text-rose-900 border-2 border-rose-300';
-                feedback.innerText = `Not quite. Correct spelling: "${m.word}". Try again!`;
+                if (m.target > 20 && m.target % 10 !== 0 && !inputVal.includes('-')) {
+                    feedback.innerText = `Almost! Remember to put a hyphen (-) between tens and ones (e.g. forty-seven)!`;
+                } else {
+                    feedback.innerText = `Not quite! Check spelling carefully for ${m.target} and try again!`;
+                }
             }
         }
 
-        /* ==========================================================================
-           MISSION 4: ECHO CAVE (ROBUST SPEAKING + SPEECH RECOGNITION + SIMULATOR CHIPS)
-           ========================================================================== */
-        const m4RoundsData = [
-            { target: 14, word: "fourteen", phrase: "", isRealTalk: false },
-            { target: 40, word: "forty", phrase: "", isRealTalk: false },
-            { target: 13, word: "thirteen", phrase: "", isRealTalk: false },
-            { target: 30, word: "thirty", phrase: "", isRealTalk: false },
-            { target: 27, word: "twenty-seven", phrase: "", isRealTalk: false },
-            { target: 19, word: "nineteen", phrase: "there are nineteen", isRealTalk: true }
+        /* MISSION 4: ECHO CAVE & ORAL INTERACTION WITH MATCHING VISUAL COUNTS */
+        const m4ContextualPrompts = [
+            { target: 14, word: "fourteen", promptText: "How many strawberries are in the bowl?", phrase: "there are fourteen strawberries", icon: "🍓", visualCount: 14 },
+            { target: 40, word: "forty", promptText: "What number is the cave door?", phrase: "it is number forty", icon: "🚪", visualCount: 1 },
+            { target: 13, word: "thirteen", promptText: "How many bright stars do you see?", phrase: "there are thirteen stars", icon: "🌟", visualCount: 13 },
+            { target: 30, word: "thirty", promptText: "What is your school locker number?", phrase: "my locker is thirty", icon: "🔒", visualCount: 1 },
+            { target: 27, word: "twenty-seven", promptText: "How many steps up to the treehouse?", phrase: "there are twenty-seven steps", icon: "👣", visualCount: 27 },
+            { target: 19, word: "nineteen", promptText: "How many golden stars are on the map?", phrase: "there are nineteen stars", icon: "⭐", visualCount: 19 }
         ];
 
         function setupM4Round() {
@@ -1510,23 +1827,38 @@
             document.getElementById('m4-feedback').className = 'hidden';
             document.getElementById('nico-transcript').innerText = `"...Press mic and talk!"`;
 
-            const currentData = m4RoundsData[(m.round - 1) % m4RoundsData.length];
+            const currentData = m4ContextualPrompts[(m.round - 1) % m4ContextualPrompts.length];
             m.target = currentData.target;
             m.word = currentData.word;
+            m.promptText = currentData.promptText;
             m.phrase = currentData.phrase;
-            m.isRealTalk = currentData.isRealTalk;
+            m.icon = currentData.icon;
+            m.visualCount = currentData.visualCount;
 
             const modeBadge = document.getElementById('m4-mode-badge');
             const promptCategory = document.getElementById('m4-prompt-category');
             const targetNum = document.getElementById('m4-target-number');
             const targetWord = document.getElementById('m4-target-word');
-            const realTalkVisual = document.getElementById('m4-realtalk-visual');
-            const voiceSelectorBox = document.getElementById('m4-voice-selector-box');
+            const visualBox = document.getElementById('m4-realtalk-visual');
             const simChips = document.getElementById('m4-sim-chips');
 
-            // Setup Demo Simulator Chips
+            /* Render exact visual objects matching the question */
+            visualBox.innerHTML = '';
+            if (m.visualCount > 1) {
+                visualBox.classList.remove('hidden');
+                for (let i = 0; i < m.visualCount; i++) {
+                    const s = document.createElement('span');
+                    s.className = 'text-xl';
+                    s.innerText = m.icon;
+                    visualBox.appendChild(s);
+                }
+            } else {
+                visualBox.classList.remove('hidden');
+                visualBox.innerHTML = `<span class="text-2xl font-heading font-black text-deepblue flex items-center gap-2">${m.icon} #${m.target}</span>`;
+            }
+
             simChips.innerHTML = '';
-            const correctChipVal = m.isRealTalk ? 'there are nineteen' : m.word;
+            const correctChipVal = m.phrase;
             
             const btnCorrect = document.createElement('button');
             btnCorrect.className = "bg-emerald-100 hover:bg-emerald-200 text-emerald-950 border border-emerald-300 font-heading font-bold text-xs px-3 py-1.5 rounded-xl transition shadow-sm";
@@ -1534,45 +1866,20 @@
             btnCorrect.innerHTML = `🗣️ Say: "${correctChipVal}" ✅`;
             simChips.appendChild(btnCorrect);
 
-            // Add distractor chips for minimal pair practice testing
             if (m.target === 13) {
                 const btnWrong = document.createElement('button');
                 btnWrong.className = "bg-rose-100 hover:bg-rose-200 text-rose-950 border border-rose-300 font-heading font-bold text-xs px-3 py-1.5 rounded-xl transition";
-                btnWrong.onclick = () => simulateVoiceInput("thirty");
-                btnWrong.innerHTML = `🗣️ Say: "thirty" (Test 13 vs 30)`;
-                simChips.appendChild(btnWrong);
-            } else if (m.target === 30) {
-                const btnWrong = document.createElement('button');
-                btnWrong.className = "bg-rose-100 hover:bg-rose-200 text-rose-950 border border-rose-300 font-heading font-bold text-xs px-3 py-1.5 rounded-xl transition";
-                btnWrong.onclick = () => simulateVoiceInput("thirteen");
-                btnWrong.innerHTML = `🗣️ Say: "thirteen" (Test 30 vs 13)`;
+                btnWrong.onclick = () => simulateVoiceInput("there are thirty stars");
+                btnWrong.innerHTML = `🗣️ Say: "there are thirty stars" (Test 13 vs 30)`;
                 simChips.appendChild(btnWrong);
             }
 
-            if (m.isRealTalk) {
-                modeBadge.innerText = "Phase 2: Oral Real Talk Challenge";
-                promptCategory.innerText = "Nico asks: 'How many stars are on the map?'";
-                targetNum.innerText = `19 ⭐`;
-                targetWord.innerText = `Answer: "There are nineteen" or "Nineteen!"`;
-                voiceSelectorBox.classList.add('hidden');
+            modeBadge.innerText = `Round ${m.round} • Contextual Oral Response`;
+            promptCategory.innerText = `Nico asks you:`;
+            targetNum.innerText = `"${m.promptText}"`;
+            targetWord.innerText = `Model Answer: "${m.phrase}" (${m.target})`;
 
-                realTalkVisual.classList.remove('hidden');
-                realTalkVisual.innerHTML = '';
-                for (let i = 0; i < 19; i++) {
-                    realTalkVisual.innerHTML += `<span class="text-xl">⭐</span>`;
-                }
-
-                speakText("How many stars are on the map?", 0.9);
-            } else {
-                modeBadge.innerText = `Phase 1: Silly Voice Repeater`;
-                promptCategory.innerText = `Target Pronunciation (Round ${m.round})`;
-                targetNum.innerText = m.target;
-                targetWord.innerText = m.word;
-                realTalkVisual.classList.add('hidden');
-                voiceSelectorBox.classList.remove('hidden');
-
-                playM4Audio();
-            }
+            playM4Audio();
         }
 
         function setVoiceMode(mode) {
@@ -1592,19 +1899,14 @@
 
         function playM4Audio() {
             const m = state.missions[4];
-            let textToSpeak = m.isRealTalk ? "There are nineteen" : m.word;
             let pitch = 1.0, rate = 0.9;
+            if (state.voiceMode === 'mouse') { pitch = 1.8; rate = 1.2; }
+            else if (state.voiceMode === 'giant') { pitch = 0.5; rate = 0.7; }
+            else if (state.voiceMode === 'whisper') { pitch = 0.9; rate = 0.6; }
 
-            if (!m.isRealTalk) {
-                if (state.voiceMode === 'mouse') { pitch = 1.8; rate = 1.2; }
-                else if (state.voiceMode === 'giant') { pitch = 0.5; rate = 0.7; }
-                else if (state.voiceMode === 'whisper') { pitch = 0.9; rate = 0.6; }
-                else if (state.voiceMode === 'robot') { pitch = 1.0; rate = 0.8; }
-            }
-            speakText(textToSpeak, rate, pitch);
+            speakText(`${m.promptText} ... You can answer: ${m.phrase}`, rate, pitch);
         }
 
-        /* SPEECH RECOGNITION & SIMULATION CONTROLLER */
         function toggleRealSpeechRecognition() {
             playSound('click');
             if (state.isListening) {
@@ -1635,7 +1937,6 @@
                 };
 
                 rec.onerror = (err) => {
-                    console.log('Speech recognition error/blocked:', err);
                     setMicActiveState(false);
                     document.getElementById('nico-transcript').innerText = `Microphone access restricted. Tap a chip below to speak!`;
                 };
@@ -1643,7 +1944,6 @@
                 rec.onend = () => { setMicActiveState(false); };
                 rec.start();
             } catch (err) {
-                console.log('Speech recognition catch error:', err);
                 setMicActiveState(false);
                 document.getElementById('nico-transcript').innerText = `Mic blocked by browser iframe. Tap a chip below to speak!`;
             }
@@ -1692,29 +1992,19 @@
             const feedback = document.getElementById('m4-feedback');
             feedback.classList.remove('hidden');
 
-            let isCorrect = false;
-
-            if (m.isRealTalk) {
-                if (spokenText.includes('nineteen') || spokenText.includes('19') || spokenText.includes('there are nineteen')) {
-                    isCorrect = true;
-                }
-            } else {
-                if (spokenText.includes(targetWord) || spokenText.includes(targetNumStr)) {
-                    isCorrect = true;
-                }
-            }
+            let isCorrect = spokenText.includes(targetWord) || spokenText.includes(targetNumStr) || spokenText.includes(m.phrase);
 
             if (isCorrect) {
-                playSound('win'); addStars(10);
+                playSound('win'); addStars(10, 4);
                 feedback.className = 'p-4 rounded-2xl text-center font-bold text-base bg-emerald-100 text-emerald-900 border-2 border-emerald-300';
-                feedback.innerText = `🗣️ Excellent Speaking! Nico heard "${m.word}" loud and clear! (+10 Stars)`;
+                feedback.innerText = `🗣️ Excellent Oral Interaction! Nico heard "${m.phrase}" loud and clear! (+10 Stars)`;
 
                 setTimeout(() => {
                     if (m.round < m.maxRounds) {
                         m.round++;
                         setupM4Round();
                     } else {
-                        feedback.innerText = `🏆 Mission 4 Completed! Master Echo Cave Speaking Star!`;
+                        feedback.innerText = `🏆 Mission 4 Completed! Master Oral Communicator Star!`;
                         setTimeout(() => backToMissionHub(), 2200);
                     }
                 }, 1600);
@@ -1729,13 +2019,13 @@
                     feedback.innerText = `Almost! Nico heard "13 (thirteen)". For 30: short stress at start (THIR-ty)!`;
                     speakText("Almost! Stress the start: THIR-ty!");
                 } else {
-                    feedback.innerText = `Nico heard "${spokenText}". Keep practicing! Try saying "${m.word}" out loud!`;
-                    speakText(`Try again! Say ${m.word}`);
+                    feedback.innerText = `Nico heard "${spokenText}". Keep practicing! Try answering "${m.phrase}"!`;
+                    speakText(`Try again! Answer ${m.phrase}`);
                 }
             }
         }
 
-        /* MEDIA RECORDER PLAYBACK */
+        /* MEDIA RECORDER */
         async function toggleMyVoiceRecording() {
             playSound('click');
             const btn = document.getElementById('rec-voice-btn');
@@ -1781,9 +2071,53 @@
             }
         }
 
-        /* ==========================================================================
-           REAL TALK & TOAST HELPERS
-           ========================================================================== */
+        /* REAL TALK & DASHBOARD HELPERS */
+        const teenTyChallenges = [
+            { target: 14, alt: 40, sentence: "My big brother is fourteen years old." },
+            { target: 40, alt: 14, sentence: "There are forty sailboats on the blue lake." },
+            { target: 13, alt: 30, sentence: "I see thirteen bright stars in the sky." },
+            { target: 30, alt: 13, sentence: "Open school locker number thirty." },
+            { target: 15, alt: 50, sentence: "Take school bus fifteen to the park." },
+            { target: 50, alt: 15, sentence: "The golden trophy costs fifty coins." }
+        ];
+        let currentTeenTyChallenge = teenTyChallenges[0];
+
+        function playTeenTyChallenge() {
+            playSound('click');
+            currentTeenTyChallenge = teenTyChallenges[Math.floor(Math.random() * teenTyChallenges.length)];
+            const fb = document.getElementById('teenty-challenge-feedback');
+            if (fb) fb.classList.add('hidden');
+
+            const opts = [currentTeenTyChallenge.target, currentTeenTyChallenge.alt].sort(() => Math.random() - 0.5);
+            const container = document.getElementById('teenty-challenge-options');
+            if (container) {
+                container.innerHTML = opts.map(num => `
+                    <button onclick="checkTeenTyChallenge(${num})" class="bg-white hover:bg-indigo-100 border-2 border-indigo-300 rounded-xl py-2.5 px-4 font-heading font-black text-deepblue text-lg shadow-sm transition">
+                        ${num} (${numberWordsMap[num]})
+                    </button>
+                `).join('');
+            }
+            speakText(currentTeenTyChallenge.sentence, 0.88);
+        }
+
+        function checkTeenTyChallenge(chosen) {
+            const fb = document.getElementById('teenty-challenge-feedback');
+            if (!fb) return;
+            fb.classList.remove('hidden');
+
+            if (chosen === currentTeenTyChallenge.target) {
+                playSound('win');
+                addStars(5, 1);
+                fb.className = "text-xs font-bold p-3 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300";
+                fb.innerText = `🎉 Great ears! Nico said: "${currentTeenTyChallenge.sentence}" (${chosen}) (+5 Stars)`;
+            } else {
+                playSound('wrong');
+                fb.className = "text-xs font-bold p-3 rounded-xl bg-rose-100 text-rose-900 border border-rose-300";
+                fb.innerText = `Oops! Listen to the stress again: "${currentTeenTyChallenge.sentence}"`;
+                speakText(currentTeenTyChallenge.sentence, 0.8);
+            }
+        }
+
         function playDialogueAudio(qText, aText) {
             playSound('click');
             speakText(`${qText} ... ${aText}`);
@@ -1791,13 +2125,39 @@
 
         function checkDialogueChoice(btn, isCorrect, explanation) {
             if (isCorrect) {
-                playSound('win'); addStars(5);
+                playSound('win'); addStars(5, 4);
                 btn.className = "bg-emeraldgreen text-cloudwhite border-2 border-cloudwhite text-left p-3 rounded-xl text-xs font-bold transition shadow";
                 showToast(explanation, 'success');
             } else {
                 playSound('wrong');
                 btn.className = "bg-rose-500 text-cloudwhite border-2 border-cloudwhite text-left p-3 rounded-xl text-xs font-bold transition";
                 showToast(explanation, 'error');
+            }
+        }
+
+        function updateAssessmentDashboard() {
+            for (let i = 1; i <= 4; i++) {
+                const prog = state.skillProgress[i] || 0;
+                const bar = document.getElementById(`sk-bar-${i}`);
+                const txt = document.getElementById(`sk-txt-${i}`);
+                if (bar) bar.style.width = `${prog}%`;
+                if (txt) {
+                    if (prog >= 80) txt.innerText = "Status: Excellent Mastery! 🌟";
+                    else if (prog >= 40) txt.innerText = "Status: Good Progress! 👍";
+                    else txt.innerText = "Status: Practice Started";
+                }
+            }
+
+            const totalProg = (state.skillProgress[1] + state.skillProgress[2] + state.skillProgress[3] + state.skillProgress[4]) / 4;
+            const summaryText = document.getElementById('assessment-summary-text');
+            if (summaryText) {
+                if (totalProg >= 75) {
+                    summaryText.innerText = `🎉 Outstanding achievement, ${state.explorerName}! You are using English numbers 1–50 fluently across listening, reading, writing, and speaking in real communicative contexts!`;
+                } else if (totalProg >= 35) {
+                    summaryText.innerText = `👍 Great progress, ${state.explorerName}! Keep completing island missions to strengthen all 4 language skills!`;
+                } else {
+                    summaryText.innerText = `🚀 Welcome Explorer! Play all 4 island missions to build complete communicative mastery in Listening, Reading, Writing, and Speaking!`;
+                }
             }
         }
 
